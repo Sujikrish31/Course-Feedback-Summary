@@ -1,4 +1,5 @@
 1. Project goal
+   
 The Course Feedback Summarizer is a Generative AI application that analyzes student feedback and generates meaningful summaries to help faculty improve teaching quality.
 
 Users: Faculty members and academic administrators.
@@ -6,12 +7,15 @@ Users: Faculty members and academic administrators.
 Input: Student feedback CSV file.
 
 Output:
+
 - Average faculty and content ratings.
 - Percentage of low ratings.
 - Common feedback themes.
 - Three strengths and three issues.
 - Two actionable improvement suggestions.
+- 
 Mandatory rules checklist
+
 - [x] Accept CSV uploads.
 - [x] Validate required columns.
 - [x] Require at least 100 feedback records.
@@ -30,6 +34,7 @@ https://github.com/user-attachments/assets/6678d178-7b1c-4dfb-aa72-4a191485c94e
 
 
 2. Dataset design
+   
 Dataset source: Synthetic dataset generated for this project.
 
 Dataset size: 120 rows.
@@ -43,6 +48,7 @@ content_rating	Content rating (1–5)
 comment	Student feedback
 
 Courses included:
+
 - Python
 - Java
 - DBMS
@@ -50,9 +56,11 @@ Courses included:
 - Computer Networks
 
 3. System architecture and data flow
+   
    <img width="605" height="476" alt="Screenshot 2026-12-07 125450" src="https://github.com/user-attachments/assets/01bb2b6c-6e42-4d34-9962-31fe7a1084fd" />
 
 Step-by-step data flow
+
 1. Faculty uploads the feedback CSV.
 2. Streamlit displays a preview.
 3. Pandas validates the dataset.
