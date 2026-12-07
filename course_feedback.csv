@@ -1,0 +1,121 @@
+response_id,course,faculty_rating,content_rating,comment
+R001,Python,5,5,The explanations were clear and the examples helped me understand each topic.
+R002,Python,4,4,"Good teaching, but the pace was slightly fast during functions."
+R003,Python,2,3,The class moved too quickly and I could not follow the loops topic.
+R004,Python,5,4,The practical examples made coding easier to understand.
+R005,Python,3,2,More practice questions are needed before the assessment.
+R006,Python,4,5,Doubts were explained patiently and clearly.
+R007,Python,2,2,The concepts were not explained step by step.
+R008,Python,5,5,The instructor used real-world examples and explained errors well.
+R009,Python,3,3,"The course content was useful, but some sessions felt rushed."
+R010,Python,4,3,"Assignments helped me practise, although instructions could be clearer."
+R011,Java,5,5,The examples made object-oriented programming easy to understand.
+R012,Java,4,4,"The faculty explained inheritance clearly, but the pace increased near the end."
+R013,Java,2,3,There was not enough time to practise programs in class.
+R014,Java,5,4,The practical demonstrations were very helpful.
+R015,Java,3,2,The assessment questions were harder than the practice questions.
+R016,Java,4,5,Doubts were answered clearly with additional examples.
+R017,Java,2,2,Some topics were covered without enough explanation.
+R018,Java,5,5,The teaching was engaging and the examples were relevant.
+R019,Java,3,3,More revision sessions would improve the course.
+R020,Java,4,4,"The notes were useful, but a few topics need clearer explanations."
+R021,DBMS,5,5,SQL queries were demonstrated clearly with practical examples.
+R022,DBMS,4,4,"The explanations were good, but joins needed more practice."
+R023,DBMS,2,3,The pace was too fast during normalization.
+R024,DBMS,5,4,Hands-on SQL sessions helped me learn quickly.
+R025,DBMS,3,2,Please provide more sample questions for the assessment.
+R026,DBMS,4,5,The faculty explained difficult concepts patiently.
+R027,DBMS,2,2,I found the explanations confusing in a few sessions.
+R028,DBMS,5,5,The real database examples made the subject interesting.
+R029,DBMS,3,3,The course was useful but needs more practical sessions.
+R030,DBMS,4,4,The study material was helpful for revision.
+R031,Operating Systems,5,5,Process scheduling was explained with simple examples.
+R032,Operating Systems,4,4,"The teaching was clear, but memory management was rushed."
+R033,Operating Systems,2,3,There was too much content in a short session.
+R034,Operating Systems,5,4,The diagrams and examples helped me understand concepts.
+R035,Operating Systems,3,2,More time is needed for numerical problems.
+R036,Operating Systems,4,5,The instructor clarified doubts with patience.
+R037,Operating Systems,2,2,Some explanations were difficult to follow.
+R038,Operating Systems,5,5,The classroom examples made operating systems easier.
+R039,Operating Systems,3,3,A short revision before the test would be useful.
+R040,Operating Systems,4,4,The notes were organised and easy to revise.
+R041,Computer Networks,5,5,Network layer concepts were explained very clearly.
+R042,Computer Networks,4,4,"The examples were good, but subnetting needs more practice."
+R043,Computer Networks,2,3,The lecture pace was fast during IP addressing.
+R044,Computer Networks,5,4,Practical demonstrations helped me understand networking.
+R045,Computer Networks,3,2,The assessment covered topics we had not practised enough.
+R046,Computer Networks,4,5,The faculty answered questions in a clear way.
+R047,Computer Networks,2,2,I need simpler explanations for routing concepts.
+R048,Computer Networks,5,5,The real-world examples made the lessons interesting.
+R049,Computer Networks,3,3,More lab time would make the course better.
+R050,Computer Networks,4,4,The handouts were useful for studying.
+R051,Python,5,5,The explanations were clear and the examples helped me understand each topic.
+R052,Python,5,4,"Good teaching, but the pace was slightly fast during functions."
+R053,Python,3,3,The class moved too quickly and I could not follow the loops topic.
+R054,Python,5,4,The practical examples made coding easier to understand.
+R055,Python,4,2,More practice questions are needed before the assessment.
+R056,Python,5,5,Doubts were explained patiently and clearly.
+R057,Python,3,2,The concepts were not explained step by step.
+R058,Python,5,5,The instructor used real-world examples and explained errors well.
+R059,Python,4,3,"The course content was useful, but some sessions felt rushed."
+R060,Python,5,3,"Assignments helped me practise, although instructions could be clearer."
+R061,Java,5,5,The examples made object-oriented programming easy to understand.
+R062,Java,5,4,"The faculty explained inheritance clearly, but the pace increased near the end."
+R063,Java,3,3,There was not enough time to practise programs in class.
+R064,Java,5,4,The practical demonstrations were very helpful.
+R065,Java,4,2,The assessment questions were harder than the practice questions.
+R066,Java,5,5,Doubts were answered clearly with additional examples.
+R067,Java,3,2,Some topics were covered without enough explanation.
+R068,Java,5,5,The teaching was engaging and the examples were relevant.
+R069,Java,4,3,More revision sessions would improve the course.
+R070,Java,5,4,"The notes were useful, but a few topics need clearer explanations."
+R071,DBMS,5,5,SQL queries were demonstrated clearly with practical examples.
+R072,DBMS,5,4,"The explanations were good, but joins needed more practice."
+R073,DBMS,3,3,The pace was too fast during normalization.
+R074,DBMS,5,4,Hands-on SQL sessions helped me learn quickly.
+R075,DBMS,4,2,Please provide more sample questions for the assessment.
+R076,DBMS,5,5,The faculty explained difficult concepts patiently.
+R077,DBMS,3,2,I found the explanations confusing in a few sessions.
+R078,DBMS,5,5,The real database examples made the subject interesting.
+R079,DBMS,4,3,The course was useful but needs more practical sessions.
+R080,DBMS,5,4,The study material was helpful for revision.
+R081,Operating Systems,5,5,Process scheduling was explained with simple examples.
+R082,Operating Systems,5,4,"The teaching was clear, but memory management was rushed."
+R083,Operating Systems,3,3,There was too much content in a short session.
+R084,Operating Systems,5,4,The diagrams and examples helped me understand concepts.
+R085,Operating Systems,4,2,More time is needed for numerical problems.
+R086,Operating Systems,5,5,The instructor clarified doubts with patience.
+R087,Operating Systems,3,2,Some explanations were difficult to follow.
+R088,Operating Systems,5,5,The classroom examples made operating systems easier.
+R089,Operating Systems,4,3,A short revision before the test would be useful.
+R090,Operating Systems,5,4,The notes were organised and easy to revise.
+R091,Computer Networks,5,5,Network layer concepts were explained very clearly.
+R092,Computer Networks,5,4,"The examples were good, but subnetting needs more practice."
+R093,Computer Networks,3,3,The lecture pace was fast during IP addressing.
+R094,Computer Networks,5,4,Practical demonstrations helped me understand networking.
+R095,Computer Networks,4,2,The assessment covered topics we had not practised enough.
+R096,Computer Networks,5,5,The faculty answered questions in a clear way.
+R097,Computer Networks,3,2,I need simpler explanations for routing concepts.
+R098,Computer Networks,5,5,The real-world examples made the lessons interesting.
+R099,Computer Networks,4,3,More lab time would make the course better.
+R100,Computer Networks,5,4,The handouts were useful for studying.
+R101,Python,4,5,The explanations were clear and the examples helped me understand each topic.
+R102,Python,3,5,"Good teaching, but the pace was slightly fast during functions."
+R103,Python,1,4,The class moved too quickly and I could not follow the loops topic.
+R104,Python,4,5,The practical examples made coding easier to understand.
+R105,Python,2,3,More practice questions are needed before the assessment.
+R106,Python,3,5,Doubts were explained patiently and clearly.
+R107,Python,1,3,The concepts were not explained step by step.
+R108,Python,4,5,The instructor used real-world examples and explained errors well.
+R109,Python,2,4,"The course content was useful, but some sessions felt rushed."
+R110,Python,3,4,"Assignments helped me practise, although instructions could be clearer."
+R111,Java,4,5,The examples made object-oriented programming easy to understand.
+R112,Java,3,5,"The faculty explained inheritance clearly, but the pace increased near the end."
+R113,Java,1,4,There was not enough time to practise programs in class.
+R114,Java,4,5,The practical demonstrations were very helpful.
+R115,Java,2,3,The assessment questions were harder than the practice questions.
+R116,Java,3,5,Doubts were answered clearly with additional examples.
+R117,Java,1,3,Some topics were covered without enough explanation.
+R118,Java,4,5,The teaching was engaging and the examples were relevant.
+R119,Java,2,4,More revision sessions would improve the course.
+R120,Java,3,5,"The notes were useful, but a few topics need clearer explanations."
