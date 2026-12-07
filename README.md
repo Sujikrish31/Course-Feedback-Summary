@@ -13,7 +13,7 @@ Output:
 - Common feedback themes.
 - Three strengths and three issues.
 - Two actionable improvement suggestions.
-- 
+ 
 Mandatory rules checklist
 
 - [x] Accept CSV uploads.
